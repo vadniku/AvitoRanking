@@ -1,0 +1,43 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter runtime files
+.ipynb_checkpoints/
+
+# Local data, caches, models and generated submissions
+competition/
+data/
+input/
+work/
+outputs/
+cache/
+features/
+models/
+*.parquet
+*.memmap
+*.cbm
+*.model
+*.log
+
+# Local Kaggle metadata/credentials
+kaggle.json
+access_token
+.env
+.env.*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

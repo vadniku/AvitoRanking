@@ -1,0 +1,3 @@
+*.ipynb linguist-language=JupyterNotebook
+*.parquet binary
+*.memmap binary
