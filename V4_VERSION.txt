@@ -1,5 +1,0 @@
-Avito Ranking Kaggle Solution
-Version: 4.0.0
-Feature cache version: 4
-
-This marker identifies the V4 code dataset for the Kaggle notebook.

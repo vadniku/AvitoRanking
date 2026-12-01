@@ -1,0 +1,18 @@
+Avito Ranking V4.6
+
+Integrated Kaggle experiment package:
+- V4.3: CatBoost ranking objective sweep (YetiRank, YetiRankPairwise, QueryCrossEntropy, QuerySoftMax, PairLogit)
+- V4.4: XGBoost LambdaMART (rank:ndcg, CUDA)
+- V4.5: user+candidate set Transformer baseline-style model and candidate-to-history cross-attention Transformer
+- V4.6: calibration/untouched-holdout ensemble selection, selected-model refit, full Test inference and Parquet validation
+
+Includes the V4.0-V4.2 tabular foundation: position-aware marginalization, advanced user-history features, and whole-part time-stratified Train sampling.
+
+Validation performed in the build environment: Python compileall and 34 tests on synthetic data / CPU smoke tests.
+A complete run on the real competition dataset in Kaggle T4x2 has NOT been executed here.
+
+Improved version (committed here):
+- Dropped QueryCrossEntropy (skipped on GPU due query<=256 limit).
+- Added a second seed for the two winning objectives (YetiRankPairwise, PairLogit) to reduce ensemble variance.
+- Added torch>=2.0 to requirements.txt.
+- Clean 60/20/20 holdout retained; refit on train+val; history ablation enabled.
